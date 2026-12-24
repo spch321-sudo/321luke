@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
+<script>/* xc321-native：裝置語音，中文優先曉辰 */(function(){try{var ss=window.speechSynthesis;if(!ss||ss.__xc)return;var sp=ss.speak.bind(ss);ss.__xc=1;ss.speak=function(u){try{if(u&&!u.voice&&/^zh/i.test(u.lang||'')){var vs=ss.getVoices()||[];for(var i=0;i<vs.length;i++){if(/曉辰|晓辰|Xiaochen/i.test(vs[i].name||'')){u.voice=vs[i];u.lang=vs[i].lang||u.lang;break;}}}}catch(e){}return sp(u);};}catch(e){}})();</script>
+
 <meta charset="utf-8">
 <script>/* 各卷存檔獨立（-sk1103）：第一次開時把舊的共用存檔 r321.v1 複製一份到 r321.luke.v1（舊 key 保留，其他卷可能還在用），並設遷移旗標避免重複 */
 try{if(!localStorage.getItem('r321.luke.mig1')){if(!localStorage.getItem('r321.luke.v1')){var _o=localStorage.getItem('r321.v1');if(_o)localStorage.setItem('r321.luke.v1',_o);}localStorage.setItem('r321.luke.mig1','1');}}catch(e){}</script>
