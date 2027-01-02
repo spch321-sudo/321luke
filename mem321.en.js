@@ -2,7 +2,7 @@
 const MEM_BOOK = "Luke", MEM_REF = "Luke", MEM_ABBR = [], MEM_UNIT = "Chapter", MEM_APP = "321 Luke Study Notes";
 const MEM_BANK = {
   1: { ask: ["How did Mary answer the angel’s words?", 38, 38], cloze: ["servant", "according to your word"],
-       keys: [["Believe", "Mary hears the angel’s words, and is willing to believe and obey", "1:26–38"], ["Praise", "Mary praises God: “My soul magnifies the Lord”", "1:46–55"], ["Opened", "Zacharias’s mouth is opened, and he blesses God", "1:57–66"]],
+       keys: [["Believe", "Mary hears the angel’s words, and is willing to believe and obey", "1:26–38"], ["Praise", "Mary and Zacharias both open their mouths to praise God", "1:46–55, 68–79"], ["Opened", "Zacharias’s mouth is opened, and he blesses God", "1:57–66"]],
        pic: "A young woman stands with her head bowed in a soft light, her hands on her breast; before her is the light of an angel, and outside the window lies the little town of Nazareth." },
   2: { ask: ["What sign did the angel say the shepherds would find?", 12, 12], cloze: ["David's city", "Savior"],
        keys: [["Born", "A Savior is born in David’s city, lying in a feeding trough", "2:1–14"], ["Spread", "The shepherds publicize widely the saying spoken to them about this child, glorifying and praising God", "2:15–20"], ["Grow", "Jesus increased in wisdom and stature, and in favor with God and men", "2:40–52"]],
